@@ -93,3 +93,10 @@ Build 002 files are being added under `steveos/` on the existing site repository
 - Future permission model: guest/root identities, sudo, file and directory ownership/group/mode metadata, `chmod`, `chown`, `id`, and authentic permission-denied errors. Keep public portfolio files immutable even with simulated root privileges; never grant real OS or server access.
 - Add regression tests for permitted read-only operations and denied unprivileged mutations, including checking that failed operations leave package and filesystem state unchanged.
 - Backlog only; no implementation requested yet. Preserve Build 003c.
+
+### Alternative shells and shell selection — backlog
+- Keep Bash as the default. Consider installable browser-based shell packages for zsh, sh (POSIX-style), fish, ksh and tcsh. These are simulated implementations, not native executables.
+- Support launching installed shells by name, nested shell sessions, `exit` to return to the parent shell, and `chsh -s /usr/bin/zsh` (or another installed shell) to change the browser-local default shell. Consider `$SHELL`, `/etc/shells` and shell-specific prompts, history and completion.
+- Support appropriate local configuration files, including `~/.bashrc`, `~/.zshrc`, `~/.profile` and `~/.config/fish/config.fish`, using safe parsers for supported settings only.
+- Share filesystem and command services across modular shell implementations; document supported syntax and differences from real shells. Start with zsh before considering additional shells. Preserve portfolio read-only boundaries and existing local data.
+- Backlog only; no implementation requested. Build 003c remains unchanged.

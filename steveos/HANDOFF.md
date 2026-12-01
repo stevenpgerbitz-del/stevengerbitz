@@ -52,3 +52,7 @@ Build 002 files are being added under `steveos/` on the existing site repository
 - Package manifests and payloads live in packages/. Installation fetches payloads, copies their command descriptors and man pages into persistent browser-local virtual /usr/bin and /usr/share/man, and registers commands. `ls /usr/bin`, `which vi`, `cat /var/lib/dpkg/status` show state. This is not Debian apt or a native executable.
 - Editors read public portfolio files without changing them. New .txt scratch files under /home/guest can be edited and saved locally in the browser. No real disk writes, server execution or GitHub writes from visitors. Browser storage availability determines persistence.
 - CRT #ffcc00 and portfolio content preserved. Hosted indexing automation remains separate and unfinished. Actual browser verification outstanding.
+
+## Build 003a — seamless command input
+- Removed the browser focus rectangle and native input decoration from the terminal command field only. The native yellow caret and a brighter prompt indicate focus. Other interactive controls retain their focus outlines.
+- No JavaScript, package, filesystem, or content changes; golden-yellow CRT preserved. Source comparison confirms the script is unchanged. Visual browser verification pending.

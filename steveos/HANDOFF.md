@@ -78,8 +78,12 @@ Build 002 files are being added under `steveos/` on the existing site repository
 - Optional GRUB Gentoo Easter egg; normal boot must remain reliable. Backlog only, no implementation yet.
 
 ### Shell authenticity, networking and hosting lab — proposed
-- Match Bash's unknown-command error exactly: `bash: COMMAND: command not found` (remove `Type help.`); review other supported command output, exit statuses and errors against real Linux. Keep help available separately.
+- Completed in Build 003c: default unknown-command error now matches Bash: `bash: COMMAND: command not found`. Review other supported command output, exit statuses and errors against real Linux later. Keep help available separately.
 - Optional browser networking packages: `curl`, `wget`, `lynx`, `dnsutils` (`dig`, `nslookup`), and optional custom `get`. Use real HTTP(S) Fetch and DNS-over-HTTPS where supported; respect CORS, safe URL handling, size/time limits and plain-text or sanitized rendering. Save downloads only into writable virtual paths. Clearly distinguish simulated ICMP/ping from HTTP timing. Any future backend proxy needs explicit security review, SSRF protection, access restrictions and rate limits; no unrestricted proxy.
 - Simulated `apache2` package and local HTTP server: virtual `/etc/apache2`, `/var/www/html`, `/var/log/apache2`, virtual hosts, editable sandbox files, `systemctl` start/stop/restart/status, internal `curl`/`lynx http://localhost`, generated access/error logs, simulated HTTP status codes and service/permission/port failures. No real listener or server process; public portfolio files remain read-only.
 - Future optional simulated troubleshooting labs for Apache, DNS, networking and permissions; other service ideas include BIND, FTP, SSH, cron and databases. Clearly label simulations and provide reset/recovery; no actual public network exposure.
 - Backlog only. Keep current working build unchanged until a feature is selected.
+
+## Build 003c — Bash unknown-command authenticity
+- Removed the extra `. Type help.` suffix from the default unknown-command response. Updated title and visible build label to 003c. Editor-specific installation hints remain unchanged.
+- Verified committed source contains the corrected default error. Live browser test pending. No other application behavior changed; networking, boot and utilities remain backlog only.

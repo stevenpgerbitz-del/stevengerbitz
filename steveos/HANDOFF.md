@@ -56,3 +56,7 @@ Build 002 files are being added under `steveos/` on the existing site repository
 ## Build 003a — seamless command input
 - Removed the browser focus rectangle and native input decoration from the terminal command field only. The native yellow caret and a brighter prompt indicate focus. Other interactive controls retain their focus outlines.
 - No JavaScript, package, filesystem, or content changes; golden-yellow CRT preserved. Source comparison confirms the script is unchanged. Visual browser verification pending.
+
+## Build 003b — terminal auto-focus
+- Automatically focuses the borderless command field after desktop boot (including Skip boot) when the page has focus and no other control is active. Click/tap on non-interactive terminal areas focuses the command field, without scrolling the page or interfering with selection, editor controls, or right clicks. Mobile does not automatically launch its keyboard.
+- Existing CRT appearance, packages, content and storage are unchanged. JavaScript syntax and ten mocked focus logic tests passed; physical browser/mobile verification remains outstanding.

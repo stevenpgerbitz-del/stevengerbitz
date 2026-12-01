@@ -1,0 +1,1 @@
+Linux From Scratch is a future learning project, not a completed project.

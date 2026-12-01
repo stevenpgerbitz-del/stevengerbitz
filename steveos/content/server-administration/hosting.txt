@@ -1,0 +1,1 @@
+My web hosting experience included iPowerWeb and GoDaddy. I have used or explored Webmin, Usermin, Virtualmin, cPanel, WHM, Plesk, Apache, PHP, MySQL, phpMyAdmin, BIND, Sendmail, Postfix, and ProFTPD. I also experimented with Mail-in-a-Box.

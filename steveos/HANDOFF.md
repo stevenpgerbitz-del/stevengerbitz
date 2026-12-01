@@ -1,0 +1,48 @@
+# SteveOS — Build 001a handoff
+
+Date: December 1, 2026
+Target: steven.gerbitz.org (separate optional portfolio page, not a replacement)
+Status: standalone local HTML preview, not deployed.
+
+## Approved direction
+SteveOS 47.0 LTS (Lifetime Technical Support). Classic golden yellow (#ffcc00) on black CRT, subtle scanlines, readable text, short simulated boot, accessible/mobile-friendly controls. Taglines: “I'm not old. I'm backward compatible.” and “I work with technology, but I work for people.” No real shell or server execution.
+
+## Build 001 scope
+- Single offline HTML file, no external dependencies.
+- Boot sequence, skip/reboot, optional CRT effects, basic commands, history navigation, tab completion, keyboard and touch quick commands.
+- `help`, `ls`, `cat`, `man steve`, `pwd`, `whoami`, `uname`, `neofetch`, `history`, `date`, `clear`, `reboot`, `exit`.
+- Easter egg: `cat gentoo.txt`, `sudo cat gentoo.txt`.
+- A link back to the regular portfolio. No modifications to the existing website.
+- Visual decision: restrained glow and scanlines with optional effects; no flickering of the full screen.
+
+## Next steps (one build at a time)
+1. Get visual approval and feedback on desktop and phone.
+2. Implement virtual directories and navigation (`cd`, paths, `ls -la`, more files).
+3. Implement read-only vi/nano simulations and manual navigation.
+4. Simulated apt package manager, update/upgrade, fsck and other jokes.
+5. Populate verified career/technology history, project links and accessible résumé navigation/download.
+6. Test thoroughly and publish only after approval.
+
+## Content to preserve for later builds
+- FreeBSD (first Unix-like OS), working Jails with SSH/FTP for others; FreeBSD Rocks learning resource.
+- Slackware, Red Hat, CentOS, Gentoo (partial, possibly X11), Arch (manual first, GUI installer later), Ubuntu, Linux Mint, Zorin; confirm any other distributions individually. Linux From Scratch is a future project, not completed experience.
+- Windows 3.1, 3.11, 95, 98, ME, NT, Windows 2000 Server; NT and 2000 were the start of networking and Windows administration.
+- BNC/coax Ethernet, AppleTalk, TCP/IP, NetBEUI; limited Token Ring, familiarity only with IPX/SPX. Avoid exaggerating experience.
+- Web hosting experience at iPowerWeb and GoDaddy; Webmin, Usermin, Virtualmin, cPanel/WHM, Plesk, Apache, MySQL, PHP, phpMyAdmin, BIND, Sendmail, Postfix, ProFTPD, Mail-in-a-Box (short-lived). Confirm specific usage where needed.
+- Key theme: encountered technologies at work and learned by experimenting at home.
+
+## Build 001a — color refinement
+- User approved exact terminal foreground #ffcc00. Adjusted prompt, output glow, cursor/LED, and near-black screen palette to match.
+- No shell functionality changes; Build 002 remains virtual filesystem and navigation.
+- Standalone preview only; live site unchanged.
+
+## Build 002 — editable content filesystem
+- User requested independent content editing and `ls` to list actual `.txt` files.
+- Separate `index.html` and `content/` tree, 12 initial editable text files; `man steve` reads `content/man/steve.txt`.
+- `ls`, `ls -la`, `cd`, `pwd`, `cat`, relative and home-relative paths, path completion and hidden entries. Empty directories are not indexed.
+- Local folder picker requires user selection again to refresh. Optional Python local preview server scans files each time `ls` loads the index. Hosted static deployment requires regenerating `content/index.json` for new/renamed/deleted files; automate during existing deployment workflow when publishing. No live website changes.
+- JS syntax and mocked DOM shell tests with real files passed; actual browser test blocked by environment navigation policy. User testing needed.
+- Next: validate on user's browser, then simulated read-only VI and Nano. Keep yellow CRT #FFCC00 and existing content separate.
+
+## GitHub repository installation
+Build 002 files are being added under `steveos/` on the existing site repository, without changing the homepage or deployment configuration. The initial content index is included. Automatic hosted re-indexing and browser verification are still outstanding.

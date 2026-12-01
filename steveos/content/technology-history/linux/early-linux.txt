@@ -1,0 +1,1 @@
+My early Unix and Linux adventures included FreeBSD, Slackware, Red Hat, Gentoo, Arch, CentOS, Ubuntu and Linux Mint. I installed Arch manually first, then used a graphical installer. I experimented with Gentoo but did not complete a full desktop installation.

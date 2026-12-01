@@ -1,0 +1,1 @@
+I set up FreeBSD Jails to give other people their own isolated environments with SSH and FTP access. I learned from FreeBSD Rocks, among other resources.

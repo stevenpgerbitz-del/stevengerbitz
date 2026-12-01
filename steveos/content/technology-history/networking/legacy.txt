@@ -1,0 +1,5 @@
+Hands-on: BNC/coax Ethernet, AppleTalk, TCP/IP, NetBEUI.
+Limited hands-on experience: Token Ring.
+Familiarity only: IPX/SPX.
+
+One missing terminator could bring a coax Ethernet segment down.

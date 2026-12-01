@@ -1,0 +1,22 @@
+STEVE(1)                  SteveOS Manual
+
+NAME
+    steve — technology problem solver and lifelong learner
+
+DESCRIPTION
+    I work with technology, but I work for people.
+
+COMPATIBILITY
+    Backward compatible. Extensive legacy experience.
+
+KNOWN ISSUES
+    Occasional memory leaks. Too many active projects.
+
+DEPENDENCIES
+    Coffee, curiosity and karaoke.
+
+ROADMAP
+    Linux From Scratch — a future adventure.
+
+END OF LIFE
+    Not scheduled.

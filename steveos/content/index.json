@@ -1,0 +1,16 @@
+{
+  "files": [
+    ".easter-eggs/backward-compatible.txt",
+    "about.txt",
+    "gentoo.txt",
+    "man/steve.txt",
+    "projects/lfs.txt",
+    "readme.txt",
+    "resources/freebsdrocks.txt",
+    "server-administration/hosting.txt",
+    "technology-history/freebsd/jails.txt",
+    "technology-history/linux/early-linux.txt",
+    "technology-history/networking/legacy.txt",
+    "technology-history/windows/history.txt"
+  ]
+}

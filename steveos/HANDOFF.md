@@ -87,3 +87,9 @@ Build 002 files are being added under `steveos/` on the existing site repository
 ## Build 003c — Bash unknown-command authenticity
 - Removed the extra `. Type help.` suffix from the default unknown-command response. Updated title and visible build label to 003c. Editor-specific installation hints remain unchanged.
 - Verified committed source contains the corrected default error. Live browser test pending. No other application behavior changed; networking, boot and utilities remain backlog only.
+
+### Simulated Linux privileges and permissions — backlog
+- User-reported bug in Build 003c: `guest@steve:~$ apt install nano` succeeds without sudo. Require simulated elevated privileges for apt/apt-get install, remove, update and upgrade; keep search and list available to guests. Match appropriate Debian apt permission-denied messages. Check each command in a chained command separately.
+- Future permission model: guest/root identities, sudo, file and directory ownership/group/mode metadata, `chmod`, `chown`, `id`, and authentic permission-denied errors. Keep public portfolio files immutable even with simulated root privileges; never grant real OS or server access.
+- Add regression tests for permitted read-only operations and denied unprivileged mutations, including checking that failed operations leave package and filesystem state unchanged.
+- Backlog only; no implementation requested yet. Preserve Build 003c.

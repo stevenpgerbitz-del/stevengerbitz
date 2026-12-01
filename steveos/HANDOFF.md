@@ -60,3 +60,8 @@ Build 002 files are being added under `steveos/` on the existing site repository
 ## Build 003b — terminal auto-focus
 - Automatically focuses the borderless command field after desktop boot (including Skip boot) when the page has focus and no other control is active. Click/tap on non-interactive terminal areas focuses the command field, without scrolling the page or interfering with selection, editor controls, or right clicks. Mobile does not automatically launch its keyboard.
 - Existing CRT appearance, packages, content and storage are unchanged. JavaScript syntax and ten mocked focus logic tests passed; physical browser/mobile verification remains outstanding.
+
+## Backlog — approved ideas, not implemented
+- Bash prompt customization: support `PS1` assignments and `export PS1`, including common Bash prompt escapes such as `\u`, `\h`, `\w`, `\W`, and `\$`. Provide a reset to the default prompt.
+- Consider a browser-local editable `~/.bashrc` and safe `source ~/.bashrc` support to persist prompt preferences. Parse supported settings only; never execute arbitrary JavaScript or real shell commands.
+- Keep the approved Build 003b terminal appearance and behavior unchanged until the next feature is selected. User requested backlog only for now.

@@ -65,3 +65,9 @@ Build 002 files are being added under `steveos/` on the existing site repository
 - Bash prompt customization: support `PS1` assignments and `export PS1`, including common Bash prompt escapes such as `\u`, `\h`, `\w`, `\W`, and `\$`. Provide a reset to the default prompt.
 - Consider a browser-local editable `~/.bashrc` and safe `source ~/.bashrc` support to persist prompt preferences. Parse supported settings only; never execute arbitrary JavaScript or real shell commands.
 - Keep the approved Build 003b terminal appearance and behavior unchanged until the next feature is selected. User requested backlog only for now.
+
+### Core Unix text utilities — proposed next feature group
+- `head` and `tail`: default 10 lines, support `-n NUMBER` and file arguments; consider `tail -f` later for simulated live logs.
+- Related proposed utilities: `less`, `more`, `grep` (including `-i` and `-n`), `wc`, `sort`, `uniq`, `echo` and `find` against the virtual filesystem.
+- Later: shell pipelines (`|`) and safe local redirection (`>`, `>>`), with portfolio files remaining read-only. Document which real Bash/GNU options are supported and include learning exercises.
+- Backlog only; no application changes until a build is selected.

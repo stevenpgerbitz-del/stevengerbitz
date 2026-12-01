@@ -1,0 +1,11 @@
+{
+  "name": "nano",
+  "version": "1.0.0",
+  "commands": [
+    "nano"
+  ],
+  "files": {
+    "usr/bin/nano": "{\"type\":\"editor\",\"style\":\"nano\"}",
+    "usr/share/man/nano.txt": "NANO(1) SteveOS browser editor\n\nUsage: nano FILE\nRead portfolio files or create local .txt scratch files.\nCtrl+O save, Ctrl+X exit.\n"
+  }
+}

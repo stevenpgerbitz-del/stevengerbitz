@@ -25,3 +25,9 @@ JavaScript syntax check and command logic tests with a mocked DOM and real text 
 
 ## Repository installation
 This copy lives in `steveos/` in the personal portfolio repository. Expected site URL: https://steven.gerbitz.org/steveos/. Existing homepage and deployment settings are unchanged. New or removed files require regenerating `content/index.json` and committing it; existing text file edits do not. Hidden files may be excluded by the existing Pages/Jekyll build.
+
+## Build 003 — installable editors
+- No optional editor installed by default. apt/apt-get is part of the base shell. `sudo apt update`, `sudo apt install vi`, `sudo apt install nano`, `apt search`, `apt list --installed`, `sudo apt remove`, `sudo apt upgrade` supported. vim aliases vi.
+- Package manifests and payloads live in packages/. Installation fetches payloads, copies their command descriptors and man pages into persistent browser-local virtual /usr/bin and /usr/share/man, and registers commands. `ls /usr/bin`, `which vi`, `cat /var/lib/dpkg/status` show state. This is not Debian apt or a native executable.
+- Editors read public portfolio files without changing them. New .txt scratch files under /home/guest can be edited and saved locally in the browser. No real disk writes, server execution or GitHub writes from visitors. Browser storage availability determines persistence.
+- CRT #ffcc00 and portfolio content preserved. Hosted indexing automation remains separate and unfinished. Actual browser verification outstanding.

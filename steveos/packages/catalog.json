@@ -1,0 +1,16 @@
+{
+  "packages": [
+    {
+      "name": "vi",
+      "version": "1.0.0",
+      "file": "vi.json",
+      "description": "VI-style editor with normal and insert modes"
+    },
+    {
+      "name": "nano",
+      "version": "1.0.0",
+      "file": "nano.json",
+      "description": "Nano-style editor with direct text input"
+    }
+  ]
+}

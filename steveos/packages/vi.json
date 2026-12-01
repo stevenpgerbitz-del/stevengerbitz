@@ -1,0 +1,13 @@
+{
+  "name": "vi",
+  "version": "1.0.0",
+  "commands": [
+    "vi",
+    "vim"
+  ],
+  "files": {
+    "usr/bin/vi": "{\"type\":\"editor\",\"style\":\"vi\"}",
+    "usr/bin/vim": "{\"type\":\"editor\",\"style\":\"vi\"}",
+    "usr/share/man/vi.txt": "VI(1) SteveOS browser editor\n\nUsage: vi FILE\nRead portfolio files or create local .txt scratch files.\ni insert, Esc normal, :w save, :q quit, :q! discard.\n"
+  }
+}

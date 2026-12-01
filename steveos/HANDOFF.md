@@ -71,3 +71,8 @@ Build 002 files are being added under `steveos/` on the existing site repository
 - Related proposed utilities: `less`, `more`, `grep` (including `-i` and `-n`), `wc`, `sort`, `uniq`, `echo` and `find` against the virtual filesystem.
 - Later: shell pipelines (`|`) and safe local redirection (`>`, `>>`), with portfolio files remaining read-only. Document which real Bash/GNU options are supported and include learning exercises.
 - Backlog only; no application changes until a build is selected.
+
+### Authentic startup and simulated recovery — proposed
+- Expand boot into BIOS/POST, interactive GRUB-style menu with countdown, kernel/initramfs messages, filesystem mounts, service startup and optional guest login. Include fast/quiet/verbose modes, skip and accessible reduced-motion options; move boot messages into editable configuration where practical.
+- Add a deliberately triggered, clearly simulated kernel panic screen (e.g. GRUB diagnostic option or hidden command), realistic console trace, humorous reason, and keyboard/touch reboot or recovery action. Never crash the browser, delete files, or alter installed packages; retain a route back to the normal portfolio.
+- Optional GRUB Gentoo Easter egg; normal boot must remain reliable. Backlog only, no implementation yet.

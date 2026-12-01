@@ -100,3 +100,8 @@ Build 002 files are being added under `steveos/` on the existing site repository
 - Support appropriate local configuration files, including `~/.bashrc`, `~/.zshrc`, `~/.profile` and `~/.config/fish/config.fish`, using safe parsers for supported settings only.
 - Share filesystem and command services across modular shell implementations; document supported syntax and differences from real shells. Start with zsh before considering additional shells. Preserve portfolio read-only boundaries and existing local data.
 - Backlog only; no implementation requested. Build 003c remains unchanged.
+
+### Virtual filesystem permissions and chroot — expanded backlog
+- Extend the existing permissions model with `chmod` (numeric and symbolic modes), `chown`, `chgrp`, `umask`, `stat`, `ls -l`, `id`, and virtual users/groups. Enforce file read/write/execute and directory traversal/write permissions consistently across commands, editors, redirection, package management and services.
+- Add simulated `chroot` after filesystem resolution and privilege enforcement are established. An elevated user can enter a virtual subtree as `/`, with a separate shell context; absolute paths, `..` and future symlinks resolve within that virtual root. `exit` returns to the parent shell. Test path resolution, nested contexts and denied operations. chroot changes apparent filesystem root, not ownership or permissions, and is not a complete security sandbox in real Linux.
+- Future optional recovery/hosting exercises using chroot; consider a separate FreeBSD jail-inspired lab later. No native process execution or actual OS access; portfolio content remains immutable, including for simulated root. Backlog only; no application code changes.
